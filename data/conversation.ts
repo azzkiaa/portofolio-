@@ -242,26 +242,26 @@ export const conversations: ConversationItem[] = [
     ]
   },
   {
-    id: "freelance",
-    question: "Are you available for freelance work?",
-    shortAnswer: "Yes, I’m open to internships, freelance web projects, and team collaborations.",
-    answer: "Yes, alongside internships, I’m open to freelance web projects, collaboration, and practical digital product work. I’m especially interested in company websites, dashboards, landing pages, portfolio sites, and web apps that need clean design and reliable implementation.",
+    id: "team-readiness",
+    question: "How do you collaborate in a company team?",
+    shortAnswer: "I use Git workflows, communicate clearly, follow specs, and iterate quickly from code reviews.",
+    answer: "I collaborate effectively in an engineering team by following Git branch/commit workflows, breaking tasks down clearly, asking early when requirements are ambiguous, and treating code reviews as the fastest way to improve code quality and product delivery.",
     category: "Career",
-    keywords: ["freelance", "client", "available", "project", "hire"],
+    keywords: ["team", "collaboration", "company", "internship", "git", "agile"],
     followUps: [
       {
-        id: "freelance-1",
-        question: "What kind of freelance work can you do?",
-        answer: "I can build company profile websites, landing pages, interactive dashboards, portfolio websites, and full-stack web prototypes."
+        id: "team-readiness-1",
+        question: "What kind of web tasks can you handle right away?",
+        answer: "I can build responsive UI components in React/Next.js and Tailwind CSS, implement client-side routing, connect REST APIs or Firebase/Supabase, and fix frontend bugs."
       },
       {
-        id: "freelance-2",
-        question: "What stack do you use for client websites?",
-        answer: "I usually use Next.js, React, TypeScript, and Tailwind CSS for modern frontend websites, paired with Firebase, Supabase, or Laravel when backend features are needed."
+        id: "team-readiness-2",
+        question: "How do you adapt to an existing codebase?",
+        answer: "I start by reading the project structure, existing components, and naming conventions so any new feature I write matches the team’s architecture and style."
       },
       {
-        id: "freelance-3",
-        question: "How can clients or recruiters contact you?",
+        id: "team-readiness-3",
+        question: "How can recruiters contact you?",
         answer: "You can reach me directly through the email, WhatsApp, or LinkedIn links in the Connect section of this portfolio."
       }
     ]
@@ -293,26 +293,26 @@ export const conversations: ConversationItem[] = [
   },
   {
     id: "goal",
-    question: "What is your long-term goal?",
-    shortAnswer: "I want to become a strong software engineer and build wealth through real estate.",
-    answer: "My long-term goal is to become a skilled software engineer and eventually build wealth through real estate investment. For now, as a student at Universitas Negeri Surabaya, I’m sharpening my skills by building real web products, gaining industry internship experience, and learning how real engineering teams operate.",
+    question: "What is your career goal?",
+    shortAnswer: "I want to grow into a strong Full-Stack Web & Software Engineer who ships reliable products.",
+    answer: "My career goal is to become a skilled Software & Web Engineer who builds fast, accessible, and maintainable web applications at scale. Right now, as a student at Universitas Negeri Surabaya, I’m looking to gain real industry experience through a Web Developer internship where I can contribute to production systems and learn from senior engineers.",
     category: "Personal",
-    keywords: ["goal", "future", "career", "real estate", "long term"],
+    keywords: ["goal", "future", "career", "software engineer", "long term"],
     followUps: [
       {
         id: "goal-1",
-        question: "Why real estate?",
-        answer: "I’m interested in real estate because it is a long-term asset-building path. I want to combine technical discipline, career growth, and financial planning over time."
+        question: "Why do you want to intern at a company?",
+        answer: "Interning at a company lets me experience real engineering workflows—code reviews, team collaboration, deadlines, and production standards—that go beyond solo learning."
       },
       {
         id: "goal-2",
-        question: "What is your career goal?",
-        answer: "My career goal is to become a reliable software engineer who can build impactful web products, collaborate well in a team, and keep improving continuously."
+        question: "Where do you want to specialize?",
+        answer: "I want to specialize in modern frontend and full-stack web engineering with React, Next.js, TypeScript, and scalable backend APIs."
       },
       {
         id: "goal-3",
         question: "What are you doing now to reach that goal?",
-        answer: "Right now, I’m building web projects, sharpening my React/Next.js and backend skills, improving my UI/UX taste, and preparing for internship opportunities at tech companies."
+        answer: "Right now, I’m building web projects, sharpening my React/Next.js and backend skills, improving my UI/UX taste, and applying for Web Developer internships."
       }
     ]
   },

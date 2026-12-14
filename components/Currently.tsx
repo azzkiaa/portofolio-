@@ -6,11 +6,11 @@ const statusItems = [
   "Student at Universitas Negeri Surabaya",
   "Building with React, Next.js, and TypeScript",
   "Developing real-world web applications & dashboards",
-  "Exploring Firebase, Supabase, and REST APIs",
-  "Improving UI/UX and product design taste",
-  "Practicing clean architecture and state management",
-  "Open for internship, freelance, and collaboration",
-  "Long-term goal: becoming a real estate investor",
+  "Integrating REST APIs, Firebase, and Supabase",
+  "Improving responsive UI/UX and web accessibility",
+  "Practicing component architecture & Git workflows",
+  "Actively seeking Web Developer / Frontend Internship",
+  "Ready to contribute in an agile engineering team",
 ];
 
 export default function Currently() {

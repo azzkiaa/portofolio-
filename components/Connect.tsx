@@ -15,7 +15,7 @@ export default function Connect() {
       >
         <h2 className="text-3xl md:text-5xl font-bold tracking-tight mb-6">Let&apos;s Connect</h2>
         <p className="text-neutral-400 max-w-lg mx-auto mb-12 text-lg">
-          Have a project, opportunity, or useful idea? Let&apos;s build something clean and real.
+          Looking for a Web Developer Intern or have a web project in mind? Let&apos;s build something clean and impactful.
         </p>
 
         <div className="flex flex-wrap justify-center gap-6 text-sm uppercase tracking-widest font-medium">

@@ -42,9 +42,13 @@ export default function Hero() {
         <p className="text-lg md:text-xl text-neutral-400 mb-4">
           I build clean, responsive websites and practical web applications.
         </p>
-        <p className="text-base text-neutral-500">
+        <p className="text-base text-neutral-500 mb-6">
           Student at Universitas Negeri Surabaya
         </p>
+        <div className="inline-flex items-center gap-2.5 px-4 py-1.5 rounded-full border border-green-500/30 bg-green-500/10 text-xs font-mono text-green-400 tracking-wide">
+          <span className="w-2 h-2 rounded-full bg-green-400 animate-pulse"></span>
+          Open for Web Developer Internship
+        </div>
       </motion.div>
     </section>
   );

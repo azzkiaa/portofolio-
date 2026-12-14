@@ -13,7 +13,10 @@ export default function Projects() {
         viewport={{ once: true }}
         transition={{ duration: 0.6 }}
       >
-        <h2 className="text-2xl font-bold tracking-tight mb-8">Projects</h2>
+        <h2 className="text-2xl font-bold tracking-tight mb-2">Projects</h2>
+        <p className="text-sm text-neutral-500 mb-8">
+          Selected web applications, dashboards, and full-stack projects from my GitHub.
+        </p>
         
         <div className="space-y-4">
           {projects.map((project, index) => (
@@ -50,16 +53,17 @@ export default function Projects() {
                 </div>
               </div>
               
-              <div className="relative z-10 flex md:flex-col gap-3">
+              <div className="relative z-10 flex flex-wrap md:flex-col items-start md:items-end gap-2.5 shrink-0">
                 <a 
                   href={project.githubLink}
                   target="_blank"
                   rel="noopener noreferrer"
                   title={`View ${project.title} on GitHub`}
                   aria-label={`View ${project.title} on GitHub`}
-                  className="w-10 h-10 rounded-full border border-white/10 flex items-center justify-center text-neutral-400 hover:text-white hover:border-white transition-colors group/btn"
+                  className="inline-flex items-center gap-2 px-3.5 py-2 rounded-full border border-white/10 text-xs text-neutral-300 hover:text-white hover:border-white transition-colors group/btn"
                 >
-                  <FolderGit2 className="w-4 h-4 group-hover/btn:scale-110 transition-transform" />
+                  <FolderGit2 className="w-3.5 h-3.5 group-hover/btn:scale-110 transition-transform" />
+                  <span>GitHub</span>
                 </a>
                 {project.demoLink && project.demoLink !== "#" && (
                   <a 
@@ -68,9 +72,10 @@ export default function Projects() {
                     rel="noopener noreferrer"
                     title={`Open ${project.title} live demo`}
                     aria-label={`Open ${project.title} live demo`}
-                    className="w-10 h-10 rounded-full border border-white/10 flex items-center justify-center text-neutral-400 hover:text-white hover:border-white transition-colors group/btn"
+                    className="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-full border border-white/10 text-xs text-neutral-300 hover:text-white hover:border-white transition-colors group/btn"
                   >
-                    <ArrowUpRight className="w-4 h-4 group-hover/btn:scale-110 transition-transform" />
+                    <span>Live Demo</span>
+                    <ArrowUpRight className="w-3.5 h-3.5 group-hover/btn:scale-110 transition-transform" />
                   </a>
                 )}
               </div>
