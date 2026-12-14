@@ -37,10 +37,10 @@ export default function Hero() {
         className="relative z-10 mt-8 max-w-2xl mx-auto px-4"
       >
         <h2 className="text-xl md:text-2xl font-medium text-white mb-3">
-          Flutter Developer / Mobile App Developer
+          Web Developer / Frontend Engineer
         </h2>
         <p className="text-lg md:text-xl text-neutral-400 mb-4">
-          I build clean mobile apps and useful digital products.
+          I build clean, responsive websites and practical web applications.
         </p>
         <p className="text-base text-neutral-500">
           Student at Universitas Negeri Surabaya

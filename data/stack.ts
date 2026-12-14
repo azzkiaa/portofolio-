@@ -1,13 +1,17 @@
 export const stack = [
-  "Flutter",
-  "Dart",
+  "React",
+  "Next.js",
+  "TypeScript",
+  "JavaScript",
+  "Tailwind CSS",
+  "Laravel",
+  "PHP",
+  "Python",
+  "Flask",
   "Firebase",
   "Supabase",
   "REST API",
   "Git",
   "GitHub",
-  "Figma",
-  "Tailwind CSS",
-  "Next.js",
-  "TypeScript"
+  "Figma"
 ];

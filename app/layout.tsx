@@ -14,8 +14,8 @@ const silkscreen = Silkscreen({
 });
 
 export const metadata: Metadata = {
-  title: "Muhammad Dzikri Azkia Ridwani | Software Engineer",
-  description: "Portfolio of Muhammad Dzikri Azkia Ridwani, a Flutter Developer & Software Engineer building clean mobile apps and useful digital products.",
+  title: "Muhammad Dzikri Azkia Ridwani | Web Developer",
+  description: "Portfolio of Muhammad Dzikri Azkia Ridwani, a Web Developer & Frontend Engineer building clean, responsive websites and useful web applications.",
 };
 
 export default function RootLayout({
