@@ -1,6 +1,7 @@
 "use client";
 
 import { motion } from "framer-motion";
+import { ArrowUpRight, FolderGit2 } from "lucide-react";
 import { featuredProject } from "../data/projects";
 
 export default function FeaturedProject() {
@@ -43,12 +44,36 @@ export default function FeaturedProject() {
               <p className="text-neutral-400 text-sm leading-relaxed">{featuredProject.learned}</p>
             </div>
 
-            <div className="flex flex-wrap gap-3 mt-8 pt-8 border-t border-white/10">
-              {featuredProject.tech.map((tech, i) => (
-                <span key={i} className="px-3 py-1 bg-white/5 rounded-full text-xs text-neutral-300 font-mono">
-                  {tech}
-                </span>
-              ))}
+            <div className="flex flex-wrap items-center justify-between gap-4 mt-8 pt-8 border-t border-white/10">
+              <div className="flex flex-wrap gap-3">
+                {featuredProject.tech.map((tech, i) => (
+                  <span key={i} className="px-3 py-1 bg-white/5 rounded-full text-xs text-neutral-300 font-mono">
+                    {tech}
+                  </span>
+                ))}
+              </div>
+              <div className="flex items-center gap-3">
+                <a
+                  href={featuredProject.githubLink}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full border border-white/15 text-xs text-neutral-300 hover:text-white hover:border-white transition-colors"
+                >
+                  <FolderGit2 className="w-3.5 h-3.5" />
+                  <span>GitHub</span>
+                </a>
+                {featuredProject.demoLink && featuredProject.demoLink !== "#" && (
+                  <a
+                    href={featuredProject.demoLink}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="inline-flex items-center gap-1.5 px-4 py-1.5 rounded-full border border-white/15 text-xs text-neutral-300 hover:text-white hover:border-white transition-colors"
+                  >
+                    <span>Live Demo</span>
+                    <ArrowUpRight className="w-3.5 h-3.5" />
+                  </a>
+                )}
+              </div>
             </div>
           </div>
         </div>

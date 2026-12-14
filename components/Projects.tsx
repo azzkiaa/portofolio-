@@ -2,7 +2,7 @@
 
 import { motion } from "framer-motion";
 import { projects } from "../data/projects";
-import { ArrowUpRight } from "lucide-react";
+import { ArrowUpRight, FolderGit2 } from "lucide-react";
 
 export default function Projects() {
   return (
@@ -52,13 +52,27 @@ export default function Projects() {
               
               <div className="relative z-10 flex md:flex-col gap-3">
                 <a 
-                  href={project.demoLink}
+                  href={project.githubLink}
                   target="_blank"
                   rel="noopener noreferrer"
+                  title={`View ${project.title} on GitHub`}
+                  aria-label={`View ${project.title} on GitHub`}
                   className="w-10 h-10 rounded-full border border-white/10 flex items-center justify-center text-neutral-400 hover:text-white hover:border-white transition-colors group/btn"
                 >
-                  <ArrowUpRight className="w-4 h-4 group-hover/btn:scale-110 transition-transform" />
+                  <FolderGit2 className="w-4 h-4 group-hover/btn:scale-110 transition-transform" />
                 </a>
+                {project.demoLink && project.demoLink !== "#" && (
+                  <a 
+                    href={project.demoLink}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    title={`Open ${project.title} live demo`}
+                    aria-label={`Open ${project.title} live demo`}
+                    className="w-10 h-10 rounded-full border border-white/10 flex items-center justify-center text-neutral-400 hover:text-white hover:border-white transition-colors group/btn"
+                  >
+                    <ArrowUpRight className="w-4 h-4 group-hover/btn:scale-110 transition-transform" />
+                  </a>
+                )}
               </div>
             </motion.div>
           ))}

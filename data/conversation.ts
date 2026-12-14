@@ -170,14 +170,14 @@ export const conversations: ConversationItem[] = [
     id: "projects",
     question: "Tell me about your projects.",
     shortAnswer: "My projects focus on mobile development, UI design, data handling, and product thinking.",
-    answer: "My projects include a Real Estate Listing App, Expense Tracker App, Student Task Manager, Portfolio Website, and Mini SaaS Dashboard Concept. Each project helps me practice software logic, UI design, data handling, navigation, and product thinking.",
+    answer: "My projects include Retailytics Dashboard (a real-time React + Firebase sales analytics dashboard), Dark Market (a Flutter e-commerce app), Kajian Islam & Mental Health, MeowPhoria, Guardify, and this Next.js Portfolio Website. Each project helps me practice software logic, UI design, data handling, and product thinking.",
     category: "Work",
     keywords: ["projects", "portfolio", "github", "app", "repository"],
     followUps: [
       {
         id: "projects-1",
         question: "What is your best project?",
-        answer: "My featured project is the Real Estate Listing App, a Flutter app concept for browsing property listings with filters, favorites, and clean property detail pages."
+        answer: "My featured project is Retailytics Dashboard, a real-time retail sales analytics dashboard built with React, React Router, and Firebase with transaction filtering."
       },
       {
         id: "projects-2",
